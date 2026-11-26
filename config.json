@@ -1,0 +1,46 @@
+{
+  "$comment": "Налаштування сайту. Поля, яких тут немає, беруться з дефолтів у src/config.mjs.",
+  "siteName": "example.com",
+  "firstPartyHosts": ["example.com"],
+  "hostAliases": {
+    "www.example.com": "example.com"
+  },
+  "locale": "uk-UA",
+  "timezoneId": "Europe/Kyiv",
+  "viewports": {
+    "desktop": { "width": 1440, "height": 900 },
+    "tablet": { "device": "iPad Mini", "width": 768, "height": 1024 },
+    "mobile": { "device": "Pixel 7", "width": 390, "height": 844 }
+  },
+  "ads": {
+    "slotSelector": "ins.adsbygoogle, [id^=\"div-gpt-ad\"]",
+    "slotIdPattern": null,
+    "slotKeyPrefix": "zone",
+    "hostPattern": "doubleclick|googlesyndication|googleadservices|adform|adnxs|criteo|smartadserver|pubmatic|rubiconproject|openx|mgid|taboola",
+    "criticalHostPattern": null
+  },
+  "modal": {
+    "selector": null,
+    "openClass": "is-opened",
+    "windowSelector": null,
+    "closeSelector": "[class*=\"close\"], button",
+    "stickyAttr": "data-footer",
+    "stickyHeight": 110,
+    "waitMs": 15000
+  },
+  "pixels": {
+    "headerStrip": { "desktop": 300, "tablet": 200, "mobile": 110 },
+    "footerStrip": 500
+  },
+  "languages": {
+    "default": "uk",
+    "codes": ["en", "ru"],
+    "fromUrl": true
+  },
+  "sites": {
+    "names": [],
+    "sourceHost": "{site}.example.com",
+    "targetHost": "{site}.preprod.example.com",
+    "authOn": "target"
+  }
+}

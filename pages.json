@@ -1,0 +1,9 @@
+[
+ {"slug":"home","lang":"uk","name":"Головна","url":"https://example.com/","dynamic":true,"group":"page-sitemap"},
+ {"slug":"about","lang":"uk","name":"/about/","url":"https://example.com/about/","group":"page-sitemap"},
+ {"slug":"blog","lang":"uk","name":"/blog/","url":"https://example.com/blog/","group":"page-sitemap"},
+ {"slug":"blog-first-post","lang":"uk","name":"/blog/first-post/","url":"https://example.com/blog/first-post/","group":"post-sitemap"},
+ {"slug":"home","lang":"en","name":"/en/","url":"https://example.com/en/","dynamic":true,"group":"page-sitemap"},
+ {"slug":"about","lang":"en","name":"/en/about/","url":"https://example.com/en/about/","group":"page-sitemap"},
+ {"slug":"404","lang":"uk","name":"404 сторінка","url":"https://example.com/this-page-does-not-exist-404","expectStatus":404}
+]

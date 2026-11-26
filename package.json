@@ -1,0 +1,27 @@
+{
+  "name": "site-regression",
+  "version": "1.0.0",
+  "description": "Visual/technical regression check for a website: capture snapshots and compare before/after",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node src/capture.mjs",
+    "ref": "node src/capture.mjs --ref",
+    "copy": "node src/capture.mjs --copy",
+    "list": "node src/list.mjs",
+    "discover": "node src/discover.mjs",
+    "compare": "node src/compare.mjs",
+    "check": "node src/check.mjs",
+    "compare-sites": "node src/compare-sites.mjs",
+    "rm": "node src/rm.mjs",
+    "prune": "node src/prune.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:unit": "node --test test/unit.test.mjs"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.65.0",
+    "pngjs": "^7.0.0"
+  }
+}
